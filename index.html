@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Keeper</title>
+  <style>
+    body {
+      
+  font-family: Arial, sans-serif;
+  background-color: darkblue;  
+  color: white;                 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+    
+
+    h1 {
+      color: wheat;
+    }
+
+    .container {
+      background:black;
+      padding: 20px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 400px;
+      text-align: center;
+    }
+
+    input {
+      width: 80%;
+      padding: 8px;
+      margin: 6px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      padding: 6px 12px;
+      margin: 6px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .add-btn {
+      background: #44bd32;
+      color: #fff;
+    }
+
+    .delete-btn {
+      background: #e84118;
+      color: #fff;
+    }
+
+    .edit-btn {
+      background: #00a8ff;
+      color: #fff;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background:gray;
+      margin: 6px 0;
+      padding: 8px;
+      border-radius: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .actions button {
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Password Keeper</h1>
+  <div class="container">
+    <h3>Total Passwords: <span id="totalCount">0</span></h3>
+
+    <input type="text" id="search" placeholder="🔍 Search by title">
+    <br><br>
+
+    <input type="text" id="title" placeholder="Enter Title">
+    <br>
+    <input type="text" id="password" placeholder="Enter Password">
+    <br>
+    <button id="addBtn" class="add-btn">Add</button>
+
+    <h3>All Passwords</h3>
+    <ul id="passwordList"></ul>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
